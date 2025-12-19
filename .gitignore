@@ -1,0 +1,8 @@
+/build/
+*.class
+*.log
+/private/
+nbproject/private/
+dist/
+.idea/
+.vscode/
